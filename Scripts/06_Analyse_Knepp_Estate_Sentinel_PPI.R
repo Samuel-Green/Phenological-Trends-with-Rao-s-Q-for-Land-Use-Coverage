@@ -856,7 +856,7 @@ saveRDS(
 
 subset.Knepp_PPI_Indices_Comparison_DF <- readRDS(
   file.path(Knepp_Processed, "Knepp_PPI_Comparison_DF_Filtered.rds")
-)
+) # And load it back in if necessary!
 
 ### Conduct a series of PERMANOVAs ####
 ## Create the PERMANOVAs subfolder inside the Knepp results directory
