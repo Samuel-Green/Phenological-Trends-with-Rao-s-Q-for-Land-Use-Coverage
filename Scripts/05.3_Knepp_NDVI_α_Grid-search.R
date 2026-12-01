@@ -194,8 +194,9 @@ target_classes <- c(
   "Coniferous woodland",
   "Arable and horticulture",
   "Improved grassland",
-  "Neutral grassland",
-  "Acid grassland",
+  "Freshwater", # Not originally suggested by Gemini but present in dataset
+  #"Neutral grassland", # Not present in data
+  #"Acid grassland", # Not present in data
   "Urban",
   "Suburban"
 )

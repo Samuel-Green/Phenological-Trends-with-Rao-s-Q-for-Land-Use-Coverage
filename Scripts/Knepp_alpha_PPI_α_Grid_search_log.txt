@@ -1,0 +1,152 @@
+nohup: ignoring input
+Loading required package: permute
+terra 1.9.11
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:terra’:
+
+    intersect, union
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+here() starts at /home/shayle/user_storage/phenological-trends-with-rao-s-q-for-land-use-coverage
+Using 12 cores for paRao and an 8-core PSOCK cluster for PERMANOVA.
+Importing spatial vectors and 2019-2024 SG-filtered PPI timeseries...
+Loaded 72 monthly PPI layers spanning 2019-01-15 to 2024-12-15.
+Selecting stratified random subsample of 25 valid tiles (identical seed to NDVI grid search)...
+Cropping, masking, and trimming PPI timeseries to the 25 sampled tiles...
+Severing lazy C++ pointers and mapping strict numeric memory (No Binning)...
+          used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells 3281606 175.3    6259698  334.4   4448207  237.6
+Vcells 4974751  38.0  319308924 2436.2 398411434 3039.7
+Pre-computed consensus raster not found; building from raw 2019-2024 UKCEH files...
+Starting two-stage PPI grid search for optimal TWDTW α (midpoint = 2)...
+2026-11-24 23:05:49.597289 | Testing PPI α = -0.1 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-24 23:20:48.68432 | paRao completed for α = -0.1
+2026-11-24 23:20:49.136409 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.1 | R2 = 0.33045
+2026-11-24 23:48:34.566472 | Testing PPI α = -0.3 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-25 00:03:38.97772 | paRao completed for α = -0.3
+2026-11-25 00:03:39.378713 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.3 | R2 = 0.33045
+2026-11-25 00:35:02.357383 | Testing PPI α = -0.5 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-25 00:50:08.850608 | paRao completed for α = -0.5
+2026-11-25 00:50:09.221875 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.5 | R2 = 0.33045
+2026-11-25 01:23:24.099095 | Testing PPI α = -0.7 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-25 01:44:03.013476 | paRao completed for α = -0.7
+2026-11-25 01:44:05.979811 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.7 | R2 = 0.33045
+2026-11-25 02:17:52.962373 | Testing PPI α = -0.9 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-25 02:38:43.242525 | paRao completed for α = -0.9
+2026-11-25 02:38:45.85036 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.9 | R2 = 0.33045
+There were 25 warnings (use warnings() to see them)
+Best coarse α is: -0.1
+2026-11-25 03:12:07.614278 | Testing PPI α = -0.05 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-25 03:33:05.028411 | paRao completed for α = -0.05
+2026-11-25 03:33:07.957182 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.05 | R2 = 0.33045
+2026-11-25 04:06:52.962727 | Testing PPI α = -0.15 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-25 04:27:38.553222 | paRao completed for α = -0.15
+2026-11-25 04:27:41.542459 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.15 | R2 = 0.33045
+2026-11-25 05:00:46.088118 | Testing PPI α = -0.2 (midpoint = 2)...
+
+---- Starting Parallel Calculation ----
+  [o]  [o]  [o]
+  Code is now running on multiple cores...
+  Please wait for the process to complete.
+
+
+
+Processing alpha: 2 Moving Window: 3
+2026-11-25 05:21:33.351884 | paRao completed for α = -0.2
+2026-11-25 05:21:36.136919 | Running PERMANOVA on 5966 stratified consensus pixels across 7 classes...
+Logged α = -0.2 | R2 = 0.33045
+There were 15 warnings (use warnings() to see them)
+          used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells 3462813 185.0    6259698  334.4   6259698  334.4
+Vcells 5337529  40.8  242921740 1853.4 398411434 3039.7
+[1] "Full Knepp PPI Grid Search Complete. Results:"
+  Alpha        R2   F_stat p_value
+6 -0.05 0.3304485 490.1647   0.001
+1 -0.10 0.3304484 490.1644   0.001
+7 -0.15 0.3304483 490.1642   0.001
+5 -0.90 0.3304482 490.1640   0.001
+8 -0.20 0.3304482 490.1640   0.001
+2 -0.30 0.3304481 490.1637   0.001
+4 -0.70 0.3304480 490.1635   0.001
+3 -0.50 0.3304480 490.1634   0.001
+The absolute optimal PPI α value is: -0.05
+All Knepp PPI grid search results exported successfully!

@@ -1,0 +1,27 @@
+nohup: ignoring input
+Loading required package: permute
+here() starts at /home/shayle/user_storage/phenological-trends-with-rao-s-q-for-land-use-coverage
+2026-10-29 01:00:36.33698: Initialising Knepp Estate NDVI PERMANOVA environment...
+Allocated 16 CPU cores for adonis2 permutation processing.
+2026-10-29 01:00:36.357296: Starting SG-Filtered Knepp NDVI raster PERMANOVAs...
+2026-10-29 01:00:36.357549: [1/3] Running PERMANOVA_Knepp_ShannonsH_SG...
+2026-10-29 01:43:44.462894: [1/3] Completed and saved PERMANOVA_Knepp_NDVI_ShannonsH_SG.rds
+          used (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells 1477837 79.0    2872305   153.4    1885816   100.8
+Vcells 2645843 20.2 2085186656 15908.8 2606483320 19885.9
+2026-10-29 01:43:44.973855: [2/3] Running PERMANOVA_Knepp_RaosQ_Classic_SG...
+2026-10-29 02:27:54.309388: [2/3] Completed and saved PERMANOVA_Knepp_NDVI_RaosQ_Classic_SG.rds
+          used (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells 1477887 79.0    2872305   153.4    1885816   100.8
+Vcells 2647298 20.2 1840064608 14038.6 2606483320 19885.9
+2026-10-29 02:27:55.055618: [3/3] Running PERMANOVA_Knepp_RaosQ_TWDTW_SG...
+2026-10-29 03:10:52.09733: [3/3] Completed and saved PERMANOVA_Knepp_NDVI_RaosQ_TWDTW_SG.rds
+          used (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells 1477936 79.0    2872305   153.4    1885816   100.8
+Vcells 2648749 20.3 1840065742 14038.6 2606483320 19885.9
+2026-10-29 03:10:52.864558: Compiling Knepp NDVI PERMANOVA results...
+     Pipeline         Index        R2        F p_value
+1 SG Filtered     Shannon H 0.5750298 3944.981   0.001
+2 SG Filtered Classic Rao Q 0.5079700 3009.951   0.001
+3 SG Filtered   TWDTW Rao Q 0.5492351 3552.395   0.001
+Knepp Estate 2019-2024 NDVI analysis complete!
